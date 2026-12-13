@@ -1,0 +1,11 @@
+       HOTEL RESERVATION RECEIPT
+----------------------------------
+Reservation ID: 1
+Customer Name: Mariyam Fatima
+Room Number: 101
+Check-in: 2026-11-02
+Check-out: 2026-11-15
+Total Amount: Rs. 13000.0
+Payment Status: PAID
+----------------------------------
+       Thank you for visiting!
